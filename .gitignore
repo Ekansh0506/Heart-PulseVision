@@ -1,0 +1,44 @@
+# ========================
+# Next.js Frontend
+# ========================
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+bun.lock
+
+# ========================
+# Python Backend
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+pcg_heart_sound_ml/data/
+pcg_heart_sound_ml/__pycache__/
+
+# ========================
+# IDE Config
+# ========================
+.orchids/
+.vscode/
+.idea/
+
+# ========================
+# OS / System Files
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# Misc / Generated
+# ========================
+*.log
+*.zip
+current_metrics.json
+output_metrics.json

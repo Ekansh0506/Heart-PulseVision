@@ -1,0 +1,2 @@
+/Users/ekansh/miniforge3/lib/python3.12/site-packages/librosa/core/pitch.py:103: UserWarning: Trying to estimate tuning from empty frequency set.
+  return pitch_tuning(
