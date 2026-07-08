@@ -1,7 +1,0 @@
-{
-  "projectId": "6b7fdc63-a3fa-4e33-9d72-8886ca452bfa",
-  "createdAt": 1768414625096,
-  "startupCommands": [
-    "pip install numpy scipy librosa pywavelets scikit-learn streamlit; cd pcg_heart_sound_ml && streamlit run app.py --server.port 8501 --server.headless true"
-  ]
-}
